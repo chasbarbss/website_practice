@@ -1,0 +1,88 @@
+/* CSS Reset */
+:root {
+  --primaryHeading: "Tenor Sans", sans-serif;
+  --bodyFont: "Karla", sans-serif;
+  --secondbodyFont: "Tenor Sans", sans-serif;
+
+  --primaryColor: #4f8434;
+  --secColor: #52b827;
+  --terColor: #333333;
+  --body-bg_color: ;
+
+  --primaryTxtColor: #333333;
+  --secTxtColor: ;
+  --subHcolor: ;
+  --bodyColor: #1a1a1a;
+
+  --black: #000;
+  --white: #fff;
+
+  --bodySize: 17px;
+  --bodyWeight: 400;
+  --lineheight: 29px;
+
+  --smallFont: 20px;
+  --mediumFont: 25px;
+  --largeFont: 55px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--bodyFont);
+  font-size: var(--bodySize);
+  font-weight: var(--bodyWeight);
+  line-height: var(--lineheight);
+  color: var(--bodyColor);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--primaryHeading);
+  line-height: 1.2;
+  overflow-wrap: break-word;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+}
